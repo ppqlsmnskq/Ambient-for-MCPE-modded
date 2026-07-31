@@ -23,14 +23,14 @@ jobs:
 
           payload = {
               'username': 'Release Bot',
-              'avatar_url': 'https://raw.githubusercontent.com/owjgbxkks/LeviLaunchroid-Modded/refs/heads/main/Yuki%20avatar.jpeg',
+              'avatar_url': 'https://github.com/owjgbxkks/Ambient-for-MCPE-modded/blob/main/Yuki%20avater.jpeg',
               'embeds': [
                   {
                       'title': '🚀 Ambient Có cập nhật mới!',
                       'description': f'Phiên bản mới của Ambient (Việt hóa) đã sẵn sàng.\n\n📦 **Phiên bản**\n\`{tag}\`\n\n🔗 **Tải xuống**\n[Bấm vào đây để tải xuống APK]({url})',
                       'color': 3899638,
                       'thumbnail': {
-                          'url': 'https://raw.githubusercontent.com/owjgbxkks/LeviLaunchroid-Modded/refs/heads/main/Levilaundroid%20icon.png'
+                          'url': 'https://github.com/owjgbxkks/Ambient-for-MCPE-modded/blob/main/Ambient%20icon.webp'
                       }
                   }
               ]
