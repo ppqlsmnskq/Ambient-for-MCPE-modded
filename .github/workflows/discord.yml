@@ -30,7 +30,7 @@ jobs:
                       'description': f'Phiên bản mới của Ambient (Việt hóa) đã sẵn sàng.\n\n📦 **Phiên bản**\n\`{tag}\`\n\n🔗 **Tải xuống**\n[Bấm vào đây để tải xuống APK]({url})',
                       'color': 3899638,
                       'thumbnail': {
-                          'url': 'https://raw.githubusercontent.com/owjgbxkks/Ambient-for-MCPE-modded/refs/heads/main/Ambient%20icon.webp'
+                          'url': 'https://raw.githubusercontent.com/owjgbxkks/Ambient-for-MCPE-modded/refs/heads/main/Ambient.jpg'
                       }
                   }
               ]
